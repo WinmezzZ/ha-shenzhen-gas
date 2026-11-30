@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "深圳燃气",
+        "description": "{hint}",
+        "data": {
+          "token": "Bearer Token",
+          "cust_no": "客户编号",
+          "account_channel_id": "Account Channel ID",
+          "code_id": "CodeId (OpenID)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "深圳燃气 token 已失效",
+        "description": "{hint}",
+        "data": {
+          "token": "新的 Bearer Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "token 无效或已过期，请重新抓包获取",
+      "cannot_connect": "无法连接深圳燃气服务",
+      "unknown": "未知错误"
+    },
+    "abort": {
+      "reauth_successful": "token 已更新，正在重新加载",
+      "already_configured": "该客户编号已配置"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": { "name": "账户余额" },
+      "current_fee": { "name": "本期气费" },
+      "owe_status": { "name": "欠费状态" },
+      "info": { "name": "账户信息" }
+    }
+  }
+}

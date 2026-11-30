@@ -1,0 +1,12 @@
+{
+  "domain": "shenzhen_gas",
+  "name": "深圳燃气",
+  "codeowners": ["@WinmezzZ"],
+  "config_flow": true,
+  "documentation": "https://github.com/WinmezzZ/ha-shenzhen-gas",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/WinmezzZ/ha-shenzhen-gas/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
