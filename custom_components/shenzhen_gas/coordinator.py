@@ -23,10 +23,9 @@ class ShenzhenGasCoordinator(DataUpdateCoordinator[dict]):
         session = async_get_clientsession(hass)
         self.client = ShenzhenGasClient(
             session,
-            config["token"],
-            config["cust_no"],
-            config["account_channel_id"],
             config["code_id"],
+            config.get("cust_no", ""),
+            config.get("account_channel_id", ""),
         )
         super().__init__(
             hass,

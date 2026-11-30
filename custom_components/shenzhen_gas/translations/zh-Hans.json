@@ -5,27 +5,26 @@
         "title": "深圳燃气",
         "description": "{hint}",
         "data": {
-          "token": "Bearer Token",
+          "code_id": "CodeId",
           "cust_no": "客户编号",
-          "account_channel_id": "Account Channel ID",
-          "code_id": "CodeId (OpenID)"
+          "account_channel_id": "渠道号 (Account Channel ID)"
         }
       },
       "reauth_confirm": {
-        "title": "深圳燃气 token 已失效",
+        "title": "深圳燃气 CodeId 已失效",
         "description": "{hint}",
         "data": {
-          "token": "新的 Bearer Token"
+          "code_id": "新的 CodeId"
         }
       }
     },
     "error": {
-      "invalid_token": "token 无效或已过期，请重新抓包获取",
+      "invalid_code": "CodeId 无效，请重新抓包获取",
       "cannot_connect": "无法连接深圳燃气服务",
       "unknown": "未知错误"
     },
     "abort": {
-      "reauth_successful": "token 已更新，正在重新加载",
+      "reauth_successful": "CodeId 已更新，正在重新加载",
       "already_configured": "该客户编号已配置"
     }
   },
